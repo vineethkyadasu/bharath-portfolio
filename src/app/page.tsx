@@ -25,7 +25,7 @@ export default function Home() {
           transition={{ delay: 0.3 }}
           className="text-lg sm:text-xl text-zinc-600 dark:text-zinc-300 max-w-2xl mx-auto"
         >
-          I'm <strong>Bharath</strong> — a creative video editor crafting visually
+          I&apos;m <strong>Bharath</strong> — a creative video editor crafting visually
           compelling, faceless short-form content using <em>CapCut</em> and <em>Alight Motion</em>.
         </motion.p>
 
@@ -50,7 +50,7 @@ export default function Home() {
           className="mt-16"
         >
           <Image
-            src="/hero-preview.jpg" // Replace this with an actual project image
+            src="/hero-preview.jpg"
             alt="Bharath video editing preview"
             width={1000}
             height={600}

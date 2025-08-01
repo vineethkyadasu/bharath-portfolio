@@ -21,7 +21,7 @@ export default function About() {
         className="max-w-4xl mx-auto text-center text-lg leading-7"
       >
         <p className="mb-6">
-          I'm <strong>Bharath</strong>, a video editor who specializes in
+          I&apos;m <strong>Bharath</strong>, a video editor who specializes in
           <span className="text-indigo-600"> faceless content, reels, and motion design</span>.
           I help creators, influencers, and brands enhance their social media presence with captivating edits that keep audiences engaged.
         </p>
@@ -31,7 +31,7 @@ export default function About() {
         </p>
 
         <p>
-          I focus on speed, story, and visual rhythm. Whether you're just starting out or already growing online, I can help your content stand out with consistency and style.
+          I focus on speed, story, and visual rhythm. Whether you&apos;re just starting out or already growing online, I can help your content stand out with consistency and style.
         </p>
       </motion.div>
     </div>
